@@ -5,6 +5,9 @@ header { background: #0a2540; border-bottom: 5px solid #cba23a; padding-top: 1.5
 .monogram { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1.5px solid #d8b45a; color: #f5d987; border-radius: .25rem; font-family: Georgia, serif; font-size: 1rem; }
 header h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 600; letter-spacing: -.045em; max-width: 800px; }
 header p { color: #d5e0e8; }
+.contact { display: table; margin-top: 1.25rem; padding: .75rem 1rem; border: 1px solid #d8b45a; border-radius: .25rem; color: #f5d987; font-weight: 700; text-decoration: none; }
+.contact:hover { background: #d8b45a; color: #0a2540; }
+.contact:focus-visible { outline: 3px solid #f5d987; outline-offset: 3px; }
 .eyebrow { color: #f1cd73; }
 main { padding-top: 1.5rem; }
 .controls { position: sticky; top: 0; z-index: 2; padding: .75rem 0; background: #f8f9fa; border-bottom: 1px solid #dce2e6; }

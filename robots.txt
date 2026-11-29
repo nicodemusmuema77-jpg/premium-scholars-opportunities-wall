@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://premiumscholarsopportunities.nicxon.tech/sitemap.xml
