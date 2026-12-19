@@ -1,0 +1,26 @@
+name: Prune Expired Opportunities
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Prune
+        run: node scripts/prune-expired.mjs
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          if ! git diff --quiet -- index.html; then
+            git add index.html
+            git commit -m "chore: prune expired opportunities"
+            git push
+          fi
