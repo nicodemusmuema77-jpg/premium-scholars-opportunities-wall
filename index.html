@@ -68,13 +68,13 @@
 </article><article class="card" data-search="aspire leaders program aspire leaders education emerging leaders online" data-category="education" data-deadline="rolling">
 <div class="card-top"><span class="pill">education</span><span class="deadline">Rolling</span></div>
 <h2>Aspire Leaders Program</h2><p class="organizer">Aspire Leaders · Online</p>
-<p class="detail">Global emerging leaders</p><p class="meta">For Emerging leaders · Found via WhatsApp · Checked 2026-12-23</p>
-<a class="apply" href="https://engage.aspireleaders.org/registration?refer=8hp4rnql" rel="noopener noreferrer" target="_blank">Apply at source <span aria-hidden="true">↗</span></a>
+<p class="detail">Global emerging leaders</p><p class="meta">For emerging leaders · Found via school email · Checked 2026-12-23</p>
+<a class="apply" href="https://engage.aspireleaders.org/registration?refer=qol4mfkt" rel="noopener noreferrer" target="_blank">Apply at source <span aria-hidden="true">↗</span></a>
 </article><article class="card" data-search="aspire leaders program aspire leaders education emerging leaders online" data-category="education" data-deadline="rolling">
 <div class="card-top"><span class="pill">education</span><span class="deadline">Rolling</span></div>
 <h2>Aspire Leaders Program</h2><p class="organizer">Aspire Leaders · Online</p>
-<p class="detail">Global emerging leaders</p><p class="meta">For emerging leaders · Found via school email · Checked 2026-12-23</p>
-<a class="apply" href="https://engage.aspireleaders.org/registration?refer=qol4mfkt" rel="noopener noreferrer" target="_blank">Apply at source <span aria-hidden="true">↗</span></a>
+<p class="detail">Global emerging leaders</p><p class="meta">For Emerging leaders · Found via WhatsApp · Checked 2026-12-23</p>
+<a class="apply" href="https://engage.aspireleaders.org/registration?refer=8hp4rnql" rel="noopener noreferrer" target="_blank">Apply at source <span aria-hidden="true">↗</span></a>
 </article><article class="card" data-search="digital customer service program generation kenya education job seekers wanting to become customer service agents kenya" data-category="education" data-deadline="rolling">
 <div class="card-top"><span class="pill">education</span><span class="deadline">Rolling</span></div>
 <h2>Digital Customer Service Program</h2><p class="organizer">Generation Kenya · Kenya</p>
@@ -100,6 +100,11 @@
 <h2>TechWings Africa</h2><p class="organizer">Tunga · Kenya, Uganda</p>
 <p class="detail">African tech professional based in Kenya or Uganda with an entrepreneurial mindset, ready to commit to 6 months</p><p class="meta">For Motivated, ambitious African tech professionals based in Kenya or Uganda · Found via WhatsApp · Checked 2026-12-23</p>
 <a class="apply" href="https://academy.tunga.io/techwings" rel="noopener noreferrer" target="_blank">Apply at source <span aria-hidden="true">↗</span></a>
+</article><article class="card" data-search="xprize accelerate learning competition xprize foundation competition teams, organizations, and innovators focused on education technology and foundational learning global" data-category="competition" data-deadline="rolling">
+<div class="card-top"><span class="pill">competition</span><span class="deadline">Rolling</span></div>
+<h2>XPRIZE Accelerate Learning Competition</h2><p class="organizer">XPRIZE Foundation · Global</p>
+<p class="detail">Open to teams aiming to improve foundational literacy and numeracy for children; specific track requirements include cost-effectiveness targets (under $10 or $40 per child per year) and specific percentage-point gains in learning outcomes.</p><p class="meta">For Teams, organizations, and innovators focused on education technology and foundational learning · Found via WhatsApp · Checked 2026-12-23</p>
+<a class="apply" href="https://www.xprize.org/competitions/accelerate-learning" rel="noopener noreferrer" target="_blank">Apply at source <span aria-hidden="true">↗</span></a>
 </article></div><p class="empty" id="empty" hidden>No matching opportunities right now.</p></main><footer>Listings come from WhatsApp groups and school email. Verify details with the organizer before applying. Use the original application page for current details. <a href="https://portfolio.nicxon.tech/" target="_blank" rel="noopener noreferrer">Builder portfolio ↗</a></footer><script>
 const search=document.querySelector('#search'),category=document.querySelector('#category'),deadlineFilter=document.querySelector('#deadline-filter'),cards=[...document.querySelectorAll('.card')],count=document.querySelector('#count'),empty=document.querySelector('#empty');function update(){const q=search.value.trim().toLowerCase(),c=category.value,limit=deadlineFilter.value,parts=Object.fromEntries(new Intl.DateTimeFormat('en',{timeZone:'Africa/Nairobi',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value])),today=parts.year+'-'+parts.month+'-'+parts.day;let visible=0;for(const card of cards){const deadline=card.dataset.deadline,days=deadline==='rolling'?Infinity:Math.round((Date.parse(deadline+'T00:00:00Z')-Date.parse(today+'T00:00:00Z'))/86400000),inTime=limit===''||limit==='rolling'&&deadline==='rolling'||limit!=='rolling'&&deadline!=='rolling'&&days>=0&&days<=Number(limit),show=(deadline==='rolling'||days>=0)&&inTime&&card.dataset.search.includes(q)&&(!c||card.dataset.category===c);card.hidden=!show;if(show)visible++}count.textContent=visible+' opportunit'+(visible===1?'y':'ies');empty.hidden=visible>0}search.addEventListener('input',update);category.addEventListener('change',update);deadlineFilter.addEventListener('change',update);document.addEventListener('visibilitychange',update);setInterval(update,60000);update();
 </script></body></html>
